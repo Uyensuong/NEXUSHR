@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BẢN GỐC  30/11",
+  "description": "A comprehensive Human Resource Information System featuring attendance tracking, payroll management, employee records, and contract handling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
